@@ -60,13 +60,14 @@ A curated list of free and useful AI tools for students, developers, marketers a
 
 Detailed, in-depth guides on AmezTrix:
 
-- [Best AI Coding Tools](https://ameztrix.com/ai/best-ai-coding-tools/)
+- [Best AI Coding Tools](https://ameztrix.com/technology/best-ai-coding-tools/)
 - [Best AI Agents for Businesses](https://ameztrix.com/ai/best-ai-agents-for-businesses/)
 - [How to Build AI Agents](https://ameztrix.com/ai/how-to-build-ai-agents/)
-- [Best Vector Databases for AI Apps](https://ameztrix.com/ai/best-vector-databases/)
-- [GEO vs SEO](https://ameztrix.com/ai/geo-vs-seo/)
-
-More guides at [ameztrix.com](https://ameztrix.com).
+- [Best Vector Databases for AI Apps](https://ameztrix.com/ai/best-vector-database-for-ai-apps/)
+- [GEO vs SEO](https://ameztrix.com/digital-marketing/geo-vs-seo/)
+- [Best AI Frameworks](https://ameztrix.com/ai/best-ai-frameworks/)
+- [LangChain vs LlamaIndex](https://ameztrix.com/ai/langchain-vs-llamaindex/)
+- [Free AI SEO Automation Setup](https://ameztrix.com/ai/free-ai-seo-automation-setup/)
 
 ## Contributing
 
