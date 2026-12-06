@@ -12,6 +12,8 @@ A curated list of free and useful AI tools for students, developers, marketers a
 - [Free AI Courses](#free-ai-courses)
 - [Full Guides](#full-guides)
 - [Contributing](#contributing)
+- [Run AI Locally](#run-ai-locally)
+- [AI for Research and Learning](#ai-for-research-and-learning)
 
 ## AI Coding Tools
 
@@ -55,6 +57,35 @@ A curated list of free and useful AI tools for students, developers, marketers a
 - [Anthropic Courses](https://www.anthropic.com/learn) - Free Claude and AI courses.
 - [Google AI Essentials](https://grow.google/ai-essentials/) - Beginner AI skills.
 - [Hugging Face Courses](https://huggingface.co/learn) - NLP and LLM learning paths.
+
+## More AI Coding Tools
+
+- [Cline](https://github.com/cline/cline) - Autonomous coding agent for VS Code.
+- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Open-source AI agent for your terminal.
+- [OpenAI Codex CLI](https://github.com/openai/codex) - Lightweight coding agent that runs in your terminal.
+- [Windsurf](https://windsurf.com) - AI-native code editor.
+
+## More AI Agents and Automation
+
+- [LangGraph](https://github.com/langchain-ai/langgraph) - Build stateful, multi-step agents.
+- [Dify](https://github.com/langgenius/dify) - Open-source platform for building LLM apps.
+- [Flowise](https://github.com/FlowiseAI/Flowise) - Drag-and-drop builder for LLM flows.
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Lightweight framework for multi-agent workflows.
+- [Model Context Protocol](https://modelcontextprotocol.io) - Open standard for connecting AI to tools and data.
+
+## Run AI Locally
+
+- [Ollama](https://ollama.com) - Run open models on your own computer.
+- [LM Studio](https://lmstudio.ai) - Desktop app to download and chat with local models.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) - Fast LLM inference in C/C++.
+- [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted chat interface for local and cloud models.
+
+## AI for Research and Learning
+
+- [NotebookLM](https://notebooklm.google) - Turn your documents into an AI research assistant.
+- [Prompt Engineering Guide](https://www.promptingguide.ai) - Free guide to writing better prompts.
+- [Whisper](https://github.com/openai/whisper) - Open-source speech-to-text.
+- [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - Node-based interface for image generation workflows.
 
 ## Full Guides
 
