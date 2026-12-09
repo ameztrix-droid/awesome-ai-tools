@@ -6,14 +6,15 @@ A curated list of free and useful AI tools for students, developers, marketers a
 
 - [AI Coding Tools](#ai-coding-tools)
 - [AI Agents and Automation](#ai-agents-and-automation)
+- [Run AI Locally](#run-ai-locally)
+- [AI for Research and Learning](#ai-for-research-and-learning)
 - [AI for SEO and Marketing](#ai-for-seo-and-marketing)
 - [AI Video and Image Tools](#ai-video-and-image-tools)
 - [AI Frameworks and Databases](#ai-frameworks-and-databases)
 - [Free AI Courses](#free-ai-courses)
 - [Full Guides](#full-guides)
 - [Contributing](#contributing)
-- [Run AI Locally](#run-ai-locally)
-- [AI for Research and Learning](#ai-for-research-and-learning)
+- [License](#license)
 
 ## AI Coding Tools
 
@@ -22,14 +23,36 @@ A curated list of free and useful AI tools for students, developers, marketers a
 - [Claude Code](https://www.anthropic.com/claude-code) - Agentic coding tool for the terminal.
 - [Continue](https://github.com/continuedev/continue) - Open-source AI code assistant.
 - [Aider](https://github.com/Aider-AI/aider) - AI pair programming in your terminal.
+- [Cline](https://github.com/cline/cline) - Autonomous coding agent for VS Code.
+- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Open-source AI agent for your terminal.
+- [OpenAI Codex CLI](https://github.com/openai/codex) - Lightweight coding agent that runs in your terminal.
+- [Windsurf](https://windsurf.com) - AI-native code editor.
 
 ## AI Agents and Automation
 
 - [LangChain](https://github.com/langchain-ai/langchain) - Framework for building LLM applications.
+- [LangGraph](https://github.com/langchain-ai/langgraph) - Build stateful, multi-step agents.
 - [LlamaIndex](https://github.com/run-llama/llama_index) - Data framework for LLM apps.
 - [n8n](https://github.com/n8n-io/n8n) - Workflow automation with AI nodes.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Multi-agent orchestration framework.
 - [AutoGen](https://github.com/microsoft/autogen) - Multi-agent conversation framework.
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Lightweight framework for multi-agent workflows.
+- [Dify](https://github.com/langgenius/dify) - Open-source platform for building LLM apps.
+- [Flowise](https://github.com/FlowiseAI/Flowise) - Drag-and-drop builder for LLM flows.
+- [Model Context Protocol](https://modelcontextprotocol.io) - Open standard for connecting AI to tools and data.
+
+## Run AI Locally
+
+- [Ollama](https://ollama.com) - Run open models on your own computer.
+- [LM Studio](https://lmstudio.ai) - Desktop app to download and chat with local models.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) - Fast LLM inference in C/C++.
+- [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted chat interface for local and cloud models.
+
+## AI for Research and Learning
+
+- [NotebookLM](https://notebooklm.google) - Turn your documents into an AI research assistant.
+- [Prompt Engineering Guide](https://www.promptingguide.ai) - Free guide to writing better prompts.
+- [Whisper](https://github.com/openai/whisper) - Open-source speech-to-text.
 
 ## AI for SEO and Marketing
 
@@ -42,6 +65,7 @@ A curated list of free and useful AI tools for students, developers, marketers a
 
 - [Canva](https://www.canva.com) - Design with built-in AI features.
 - [Stable Diffusion](https://github.com/Stability-AI/stablediffusion) - Open-source image generation.
+- [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - Node-based interface for image generation workflows.
 - [Squoosh](https://squoosh.app) - Free image compression.
 
 ## AI Frameworks and Databases
@@ -57,35 +81,6 @@ A curated list of free and useful AI tools for students, developers, marketers a
 - [Anthropic Courses](https://www.anthropic.com/learn) - Free Claude and AI courses.
 - [Google AI Essentials](https://grow.google/ai-essentials/) - Beginner AI skills.
 - [Hugging Face Courses](https://huggingface.co/learn) - NLP and LLM learning paths.
-
-## More AI Coding Tools
-
-- [Cline](https://github.com/cline/cline) - Autonomous coding agent for VS Code.
-- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Open-source AI agent for your terminal.
-- [OpenAI Codex CLI](https://github.com/openai/codex) - Lightweight coding agent that runs in your terminal.
-- [Windsurf](https://windsurf.com) - AI-native code editor.
-
-## More AI Agents and Automation
-
-- [LangGraph](https://github.com/langchain-ai/langgraph) - Build stateful, multi-step agents.
-- [Dify](https://github.com/langgenius/dify) - Open-source platform for building LLM apps.
-- [Flowise](https://github.com/FlowiseAI/Flowise) - Drag-and-drop builder for LLM flows.
-- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Lightweight framework for multi-agent workflows.
-- [Model Context Protocol](https://modelcontextprotocol.io) - Open standard for connecting AI to tools and data.
-
-## Run AI Locally
-
-- [Ollama](https://ollama.com) - Run open models on your own computer.
-- [LM Studio](https://lmstudio.ai) - Desktop app to download and chat with local models.
-- [llama.cpp](https://github.com/ggml-org/llama.cpp) - Fast LLM inference in C/C++.
-- [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted chat interface for local and cloud models.
-
-## AI for Research and Learning
-
-- [NotebookLM](https://notebooklm.google) - Turn your documents into an AI research assistant.
-- [Prompt Engineering Guide](https://www.promptingguide.ai) - Free guide to writing better prompts.
-- [Whisper](https://github.com/openai/whisper) - Open-source speech-to-text.
-- [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - Node-based interface for image generation workflows.
 
 ## Full Guides
 
