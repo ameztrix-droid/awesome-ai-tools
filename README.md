@@ -60,6 +60,7 @@ A curated list of free and useful AI tools for students, developers, marketers a
 - [Google Trends](https://trends.google.com) - Find trending keywords.
 - [AnswerThePublic](https://answerthepublic.com) - Question-based keyword ideas.
 - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) - Site crawler for technical SEO.
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Connect B2B marketing and sales workflows to an AI agent. Free CRM and MCP.
 
 ## AI Video and Image Tools
 
