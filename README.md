@@ -35,6 +35,7 @@ A curated list of free and useful AI tools for students, developers, marketers a
 - [LlamaIndex](https://github.com/run-llama/llama_index) - Data framework for LLM apps.
 - [n8n](https://github.com/n8n-io/n8n) - Workflow automation with AI nodes.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Multi-agent orchestration framework.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop app for coordinating AI agents across project files.
 - [AutoGen](https://github.com/microsoft/autogen) - Multi-agent conversation framework.
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Lightweight framework for multi-agent workflows.
 - [Dify](https://github.com/langgenius/dify) - Open-source platform for building LLM apps.
