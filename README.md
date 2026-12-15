@@ -67,6 +67,7 @@ A curated list of free and useful AI tools for students, developers, marketers a
 - [Stable Diffusion](https://github.com/Stability-AI/stablediffusion) - Open-source image generation.
 - [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - Node-based interface for image generation workflows.
 - [Squoosh](https://squoosh.app) - Free image compression.
+- [Vidmoat](https://vidmoat.com/) - Hosted AI video editor with a free plan; its agent edits on a timeline.
 
 ## AI Frameworks and Databases
 
