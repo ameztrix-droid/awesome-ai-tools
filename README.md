@@ -51,6 +51,7 @@ A curated list of free and useful AI tools for students, developers, marketers a
 ## AI for Research and Learning
 
 - [NotebookLM](https://notebooklm.google) - Turn your documents into an AI research assistant.
+- [ReMynd](https://remyndai.com/) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [Prompt Engineering Guide](https://www.promptingguide.ai) - Free guide to writing better prompts.
 - [Whisper](https://github.com/openai/whisper) - Open-source speech-to-text.
 
