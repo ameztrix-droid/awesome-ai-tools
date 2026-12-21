@@ -47,6 +47,7 @@ A curated list of free and useful AI tools for students, developers, marketers a
 - [LM Studio](https://lmstudio.ai) - Desktop app to download and chat with local models.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - Fast LLM inference in C/C++.
 - [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted chat interface for local and cloud models.
+- [AI Panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway in Go and React with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 
 ## AI for Research and Learning
 
