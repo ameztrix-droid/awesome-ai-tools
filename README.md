@@ -52,6 +52,7 @@ A curated list of free and useful AI tools for students, developers, marketers a
 
 - [NotebookLM](https://notebooklm.google) - Turn your documents into an AI research assistant.
 - [Prompt Engineering Guide](https://www.promptingguide.ai) - Free guide to writing better prompts.
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1; API https://sebaioffical.lovable.app/api/sebaiapi; tools and reasoning supported; all models trained by Seb AI Inc.
 - [Whisper](https://github.com/openai/whisper) - Open-source speech-to-text.
 
 ## AI for SEO and Marketing
