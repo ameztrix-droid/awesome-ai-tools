@@ -50,6 +50,7 @@ A curated list of free and useful AI tools for students, developers, marketers a
 
 ## AI for Research and Learning
 
+- [Altworthy MCP](https://altworthy.com/agents) - Compare alternatives to Big Tech apps using dated ownership and pricing sources.
 - [NotebookLM](https://notebooklm.google) - Turn your documents into an AI research assistant.
 - [Prompt Engineering Guide](https://www.promptingguide.ai) - Free guide to writing better prompts.
 - [Whisper](https://github.com/openai/whisper) - Open-source speech-to-text.
